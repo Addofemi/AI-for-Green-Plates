@@ -108,4 +108,4 @@ Open `http://127.0.0.1:8000/docs` for interactive Swagger documentation.
 }
 ```
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://<your-app-name>.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-for-green-plates.streamlit.app)
